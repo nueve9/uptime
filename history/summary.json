@@ -107,7 +107,7 @@
     "status": "up",
     "uptime": "98.62%",
     "uptimeDay": "44.26%",
-    "uptimeWeek": "59.25%",
+    "uptimeWeek": "59.52%",
     "uptimeMonth": "63.43%",
     "uptimeYear": "92.06%",
     "time": 1053,
@@ -233,7 +233,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 692,
+      "2026-12-04": 719,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
