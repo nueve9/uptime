@@ -13,7 +13,7 @@
     "time": 106,
     "timeDay": 78,
     "timeWeek": 109,
-    "timeMonth": 105,
+    "timeMonth": 106,
     "timeYear": 105,
     "dailyMinutesDown": {
       "2026-08-15": 30,
@@ -39,7 +39,7 @@
     "time": 208,
     "timeDay": 40,
     "timeWeek": 210,
-    "timeMonth": 171,
+    "timeMonth": 174,
     "timeYear": 196,
     "dailyMinutesDown": {}
   },
@@ -57,7 +57,7 @@
     "time": 268,
     "timeDay": 349,
     "timeWeek": 270,
-    "timeMonth": 243,
+    "timeMonth": 237,
     "timeYear": 255,
     "dailyMinutesDown": {}
   },
@@ -93,7 +93,7 @@
     "time": 50,
     "timeDay": 27,
     "timeWeek": 49,
-    "timeMonth": 57,
+    "timeMonth": 59,
     "timeYear": 42,
     "dailyMinutesDown": {}
   },
@@ -102,17 +102,17 @@
     "url": "$SECRET_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "secret-site-bis",
-    "status": "down",
-    "uptime": "98.45%",
-    "uptimeDay": "72.60%",
-    "uptimeWeek": "59.03%",
-    "uptimeMonth": "60.24%",
-    "uptimeYear": "91.01%",
-    "time": 1041,
-    "timeDay": 813,
+    "status": "up",
+    "uptime": "98.44%",
+    "uptimeDay": "48.75%",
+    "uptimeWeek": "59.08%",
+    "uptimeMonth": "59.37%",
+    "uptimeYear": "90.94%",
+    "time": 1040,
+    "timeDay": 816,
     "timeWeek": 817,
-    "timeMonth": 875,
-    "timeYear": 1031,
+    "timeMonth": 878,
+    "timeYear": 1030,
     "dailyMinutesDown": {
       "2026-09-18": 601,
       "2026-09-17": 108,
@@ -197,7 +197,7 @@
       "2026-12-14": 693,
       "2026-12-16": 287,
       "2026-12-17": 389,
-      "2026-12-18": 5
+      "2026-12-18": 385
     }
   },
   {
@@ -214,7 +214,7 @@
     "time": 149,
     "timeDay": 75,
     "timeWeek": 96,
-    "timeMonth": 97,
+    "timeMonth": 98,
     "timeYear": 135,
     "dailyMinutesDown": {
       "2026-02-20": 60,
@@ -238,7 +238,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 220,
+      "2026-12-18": 605,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
