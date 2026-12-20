@@ -13,7 +13,7 @@
     "time": 106,
     "timeDay": 112,
     "timeWeek": 107,
-    "timeMonth": 95,
+    "timeMonth": 94,
     "timeYear": 105,
     "dailyMinutesDown": {
       "2026-08-15": 30,
@@ -39,7 +39,7 @@
     "time": 208,
     "timeDay": 204,
     "timeWeek": 208,
-    "timeMonth": 176,
+    "timeMonth": 175,
     "timeYear": 197,
     "dailyMinutesDown": {}
   },
@@ -57,7 +57,7 @@
     "time": 267,
     "timeDay": 235,
     "timeWeek": 259,
-    "timeMonth": 237,
+    "timeMonth": 234,
     "timeYear": 254,
     "dailyMinutesDown": {}
   },
@@ -93,7 +93,7 @@
     "time": 50,
     "timeDay": 64,
     "timeWeek": 50,
-    "timeMonth": 45,
+    "timeMonth": 44,
     "timeYear": 42,
     "dailyMinutesDown": {}
   },
@@ -102,19 +102,18 @@
     "url": "$SECRET_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "secret-site-bis",
-    "status": "up",
-    "uptime": "98.41%",
-    "uptimeDay": "56.58%",
-    "uptimeWeek": "56.35%",
-    "uptimeMonth": "59.15%",
-    "uptimeYear": "90.77%",
+    "status": "down",
+    "uptime": "98.42%",
+    "uptimeDay": "61.27%",
+    "uptimeWeek": "58.68%",
+    "uptimeMonth": "59.31%",
+    "uptimeYear": "90.84%",
     "time": 1040,
-    "timeDay": 891,
+    "timeDay": 916,
     "timeWeek": 828,
     "timeMonth": 883,
     "timeYear": 1029,
     "dailyMinutesDown": {
-      "2026-09-18": 356,
       "2026-09-20": 387,
       "2026-09-21": 405,
       "2026-09-22": 427,
@@ -197,7 +196,8 @@
       "2026-12-16": 287,
       "2026-12-17": 389,
       "2026-12-18": 851,
-      "2026-12-19": 792
+      "2026-12-19": 792,
+      "2026-12-20": 5
     }
   },
   {
@@ -214,7 +214,7 @@
     "time": 148,
     "timeDay": 116,
     "timeWeek": 97,
-    "timeMonth": 98,
+    "timeMonth": 96,
     "timeYear": 134,
     "dailyMinutesDown": {
       "2026-02-20": 60,
@@ -238,7 +238,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 166,
+      "2026-12-20": 407,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
