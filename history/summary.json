@@ -14,7 +14,7 @@
     "timeDay": 117,
     "timeWeek": 94,
     "timeMonth": 95,
-    "timeYear": 105,
+    "timeYear": 104,
     "dailyMinutesDown": {
       "2026-08-15": 30,
       "2026-08-16": 41,
@@ -38,9 +38,9 @@
     "uptimeYear": "100.00%",
     "time": 208,
     "timeDay": 211,
-    "timeWeek": 171,
+    "timeWeek": 162,
     "timeMonth": 176,
-    "timeYear": 197,
+    "timeYear": 196,
     "dailyMinutesDown": {}
   },
   {
@@ -56,7 +56,7 @@
     "uptimeYear": "100.00%",
     "time": 268,
     "timeDay": 423,
-    "timeWeek": 275,
+    "timeWeek": 296,
     "timeMonth": 240,
     "timeYear": 255,
     "dailyMinutesDown": {}
@@ -102,19 +102,18 @@
     "url": "$SECRET_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "secret-site-bis",
-    "status": "up",
-    "uptime": "98.39%",
-    "uptimeDay": "66.92%",
-    "uptimeWeek": "56.04%",
-    "uptimeMonth": "59.34%",
-    "uptimeYear": "90.67%",
+    "status": "down",
+    "uptime": "98.41%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "65.43%",
+    "uptimeMonth": "60.29%",
+    "uptimeYear": "90.73%",
     "time": 1040,
-    "timeDay": 758,
-    "timeWeek": 830,
+    "timeDay": 920,
+    "timeWeek": 825,
     "timeMonth": 883,
-    "timeYear": 1029,
+    "timeYear": 1028,
     "dailyMinutesDown": {
-      "2026-09-21": 353,
       "2026-09-22": 427,
       "2026-09-23": 339,
       "2026-09-24": 501,
@@ -197,7 +196,8 @@
       "2026-12-18": 851,
       "2026-12-19": 792,
       "2026-12-20": 749,
-      "2026-12-21": 587
+      "2026-12-21": 587,
+      "2026-12-23": 5
     }
   },
   {
@@ -213,7 +213,7 @@
     "uptimeYear": "99.97%",
     "time": 148,
     "timeDay": 110,
-    "timeWeek": 92,
+    "timeWeek": 90,
     "timeMonth": 94,
     "timeYear": 134,
     "dailyMinutesDown": {
@@ -238,7 +238,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 288,
+      "2026-12-23": 176,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -601,8 +602,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   }
 ]
